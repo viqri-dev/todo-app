@@ -1,0 +1,29 @@
+body{
+  font-family: Arial;
+  max-width: 400px;
+  margin: 40px auto;
+}
+
+input{
+  padding: 8px;
+}
+
+button{
+  padding: 8px;
+}
+
+li{
+  margin-top: 10px;
+  cursor: pointer;
+}
+
+.done{
+  text-decoration: line-through;
+  color: gray;
+}
+
+.delete-btn{
+  margin-left: 10px;
+  color: red;
+  cursor: pointer;
+}
